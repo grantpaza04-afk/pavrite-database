@@ -1,0 +1,2726 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Maka T - Chat Export</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 900px; margin: 20px auto; padding: 20px; background: #f5f5f5; color: #222; }
+    h1 { color: #075E54; margin-bottom: 4px }
+    .meta { color: #666; margin-bottom: 14px; }
+
+    .messages { display:block }
+    .message { background: #fff; padding: 10px 12px; margin: 8px 0; border-radius: 10px; box-shadow: 0 1px 2px rgba(0,0,0,0.06); position: relative }
+    .message.sent { background: #DCF8C6; margin-left: 60px }
+    .message.received { background: #fff; margin-right: 60px }
+
+    .message.system-notification { align-self:center; margin:10px auto; max-width:80%; background:#fff4cf; color:#67716c; text-align:center; font-size:0.9em; }
+    .author { font-weight:600; color:#075E54; margin-bottom:6px }
+    .timestamp { font-size:0.8em; color:#777; margin-top:8px }
+    .reactions { display:flex; flex-wrap:wrap; gap:4px; margin-top:8px; font-size:0.9em; color:#555 }
+    .reaction { background:#f0f2f5; border:1px solid #ddd; border-radius:14px; padding:3px 8px; white-space:pre-wrap }
+    .reaction.by-me { background:#e0f5e9; border-color:#25d366 }
+    .caption { margin:6px 0; font-style:italic; color:#333 }
+    .body { margin:6px 0; white-space:pre-wrap; word-break:break-word }
+
+    .file a { color:#075E54; text-decoration:underline }
+    .tags { margin-bottom:6px }
+    .tag { background:#eee; border-radius:6px; padding:2px 6px; font-size:0.8em; color:#555; margin-right:6px }
+
+    .quoted { border-left:3px solid #ccc; padding:6px 10px; border-radius:6px; background:#fafafa; margin:6px 0 }
+    .quoted-text { color:#555; font-size:0.95em; }
+
+    .buttons { margin-top:6px; display:flex; gap:8px; flex-wrap:wrap }
+    a.btn, button.btn { display:inline-block; background:#075E54; color:#fff; padding:6px 10px; border-radius:6px; text-decoration:none; font-size:0.95em; border:none; cursor:pointer }
+    a.btn:hover, button.btn:hover { opacity:0.9 }
+
+    img, video { max-width:100%; height:auto }
+    .media-meta { font-size:0.85em; color:#666; margin-top:6px }
+    .contact { min-width:220px; overflow-wrap:anywhere; padding:8px 0; }
+    .contact + .contact { border-top:1px solid #d9e2dd; }
+    .contact-heading { display:flex; align-items:center; gap:10px; margin-bottom:8px; color:#075e54; }
+    .contact-download { display:flex; align-items:center; justify-content:center; gap:8px; padding:8px; margin-top:10px; border-top:1px solid #d9e2dd; color:#075e54; text-decoration:none; }
+  </style>
+  
+</head>
+<body>
+  <h1>Maka T</h1>
+  <div class="meta">
+    <div>Exported: 12/12/2026, 2:56:43 PM</div>
+    <div>Total Messages: 200</div>
+    <div>Media files: 4</div>
+    
+  </div>
+
+  <div class="messages">
+    
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">howre you and the mrs</div>
+        
+        
+        <div class="timestamp">10/2/2026, 9:25:19 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">howre you and the mrs</div></div>
+        
+        
+        <div class="body">Good and you and mr 🙏🏽</div>
+        
+        
+        <div class="timestamp">10/2/2026, 9:45:36 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">cant complain really</div>
+        
+        
+        <div class="timestamp">10/2/2026, 10:19:49 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">i just wanted to check in and hear how you guys are</div>
+        
+        
+        <div class="timestamp">10/2/2026, 10:20:06 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">cant complain really</div></div>
+        
+        
+        <div class="body">Yessir 🙏🏽🙏🏽we thank God</div>
+        
+        
+        <div class="timestamp">10/2/2026, 10:20:13 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">i just wanted to check in and hear how you guys are</div></div>
+        
+        
+        <div class="body">We good thank you so much 😭👍🏽</div>
+        
+        
+        <div class="timestamp">10/2/2026, 10:20:40 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">pakadaro pakanaka saka😌</div>
+        
+        
+        <div class="timestamp">10/2/2026, 10:22:04 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">[video]</div><div style="font-size:0.9em; color:#666;">Mr &amp; Mrs Paza ❤️💍</div></div>
+        
+        
+        <div class="body">munotaura zveee
+omg send me dis or something</div>
+        
+        
+        <div class="timestamp">10/3/2026, 10:15:30 PM</div>
+      </div>
+    
+
+      <div class="message received" data-type="ptt">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">[video]</div><div style="font-size:0.9em; color:#666;">Mr &amp; Mrs Paza ❤️💍</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">⏱ 0:07 • 19 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">10/3/2026, 10:15:41 PM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="image">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">munotaura zveee
+omg send me dis or something</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">720×1280 • 175 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">10/3/2026, 10:16:54 PM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">[ptt]</div></div>
+        
+        
+        <div class="body">I knew it that time 😭🤣🤣🤣</div>
+        
+        
+        <div class="timestamp">10/3/2026, 10:17:29 PM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">Thank you 🙏🏽</div>
+        
+        
+        <div class="timestamp">10/3/2026, 10:17:32 PM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="ptt">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">⏱ 0:07 • 18 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">10/3/2026, 10:17:46 PM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">[image]</div></div>
+        
+        
+        <div class="body">ndahwa moyo kufara</div>
+        
+        
+        <div class="timestamp">10/3/2026, 10:17:47 PM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">I knew it that time 😭🤣🤣🤣</div></div>
+        
+        
+        <div class="body">hamungondiudze henyu🤣🤣🤣</div>
+        
+        
+        <div class="timestamp">10/3/2026, 10:17:56 PM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">and you guys looked sooo good 🥹</div>
+        
+        
+        <div class="timestamp">10/3/2026, 10:18:07 PM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">[ptt]</div></div>
+        
+        
+        <div class="body">fast fast yacho yakazongobuda wani😌</div>
+        
+        
+        <div class="timestamp">10/3/2026, 10:18:16 PM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="ptt">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">and you guys looked sooo good 🥹</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">⏱ 0:12 • 30 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">10/3/2026, 10:26:59 PM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">🤣🤣🤣🤣</div>
+        
+        
+        <div class="timestamp">10/3/2026, 10:44:04 PM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">chachisisadzike ka
+rightttt</div>
+        
+        
+        <div class="timestamp">10/3/2026, 10:44:09 PM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="ptt">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">chachisisadzike ka
+rightttt</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">⏱ 0:22 • 56 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">10/3/2026, 10:45:10 PM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">you:</div>
+        
+        
+        <div class="timestamp">10/3/2026, 10:45:39 PM</div>
+      </div>
+    
+
+      <div class="message received" data-type="sticker">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">484 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">10/3/2026, 10:45:42 PM</div>
+      </div>
+    
+
+      <div class="message received" data-type="ptt">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">⏱ 0:21 • 51 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">10/3/2026, 10:46:09 PM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="sticker">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">77 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">10/3/2026, 10:46:10 PM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="ptt">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">⏱ 1:07 • 169 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">10/3/2026, 10:47:41 PM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">Bhururu</div>
+        
+        
+        <div class="timestamp">11/2/2026, 10:17:43 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="image">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">607×1080 • 52 KB</div></div>
+        <div class="caption">Kuri sei ikoko 😁😂</div>
+        
+        
+        
+        <div class="timestamp">11/2/2026, 10:18:37 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">vanhu vari murudo munosemesa</div>
+        
+        
+        <div class="timestamp">11/2/2026, 10:28:25 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">🤣🤣🤣🤣</div>
+        
+        
+        <div class="timestamp">11/2/2026, 10:28:27 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">[image]</div><div style="font-size:0.9em; color:#666;">Kuri sei ikoko 😁😂</div></div>
+        
+        
+        <div class="body">zvaakunakidza kaaa</div>
+        
+        
+        <div class="timestamp">11/2/2026, 10:28:31 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="sticker">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">447 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">11/2/2026, 10:28:34 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">vanhu vari murudo munosemesa</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">252 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">11/2/2026, 10:28:46 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">zvaakunakidza kaaa</div></div>
+        
+        
+        <div class="body">Tiku cruiser</div>
+        
+        
+        <div class="timestamp">11/2/2026, 10:29:34 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">Urisei</div>
+        
+        
+        <div class="timestamp">11/2/2026, 10:30:20 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">Urisei</div></div>
+        
+        
+        <div class="body">ndaakuremerwa wangudaaa🤣🤣</div>
+        
+        
+        <div class="timestamp">11/2/2026, 11:59:56 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">Tiku cruiser</div></div>
+        
+        
+        <div class="body">🤣rightttt letsgoooo</div>
+        
+        
+        <div class="timestamp">11/2/2026, 11:59:57 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="sticker">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">18 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">11/2/2026, 11:59:57 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">ndaakuremerwa wangudaaa🤣🤣</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">252 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">11/2/2026, 12:19:44 PM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">Kuno akuchema musana bro I can feel it too 😭💔</div>
+        
+        
+        <div class="timestamp">11/2/2026, 12:20:01 PM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">[sticker]</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">17 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">11/2/2026, 12:20:08 PM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">Kuno akuchema musana bro I can feel it too 😭💔</div></div>
+        
+        
+        <div class="body">awww man
+chenjera hanzi munohakira</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:23:05 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">🤣🤣🤣my husband cant sleep on his tummy anymore</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:23:14 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="sticker">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">18 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">11/4/2026, 11:23:22 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">ameno hakooo</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:23:24 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">🤣🤣🤣my husband cant sleep on his tummy anymore</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">252 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">11/4/2026, 11:31:36 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">Haaa horror</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:31:41 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">But Zvese bho ?</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:31:46 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">hapana zvese bho</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:32:20 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">THIS IS A WARNING TO YOUR WIFE</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:32:28 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">IT DOES NOOOT GETBETTERRR</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:32:33 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="sticker">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">262 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">11/4/2026, 11:32:40 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="sticker">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">263 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">11/4/2026, 11:32:41 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">I won’t show her this 🤣</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:32:53 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">🤣🤣🤣🤣🤣</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:33:00 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">I won’t show her this 🤣</div></div>
+        
+        
+        <div class="body">hooo
+keep her living in delusion</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:33:09 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">🤣🤣🤣🤣🤣</div></div>
+        
+        
+        <div class="body">How many weeks iwewe ?</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:33:14 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">hooo
+keep her living in delusion</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">262 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">11/4/2026, 11:33:22 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="ptt">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">⏱ 0:22 • 55 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">11/4/2026, 11:33:36 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">How many weeks iwewe ?</div></div>
+        
+        
+        <div class="body">baba takweva
+like ndogona kutongogomera pachamber akabuda</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:33:47 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">37💀💀</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:33:50 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">baba takweva
+like ndogona kutongogomera pachamber akabuda</div></div>
+        
+        
+        <div class="body">You are almost there 💀😭😭</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:34:26 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">You are almost there 💀😭😭</div></div>
+        
+        
+        <div class="body">literaaallyyy</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:34:33 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="sticker">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">18 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">11/4/2026, 11:34:36 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">baba takweva
+like ndogona kutongogomera pachamber akabuda</div></div>
+        
+        
+        <div class="body">😭😂🤣🤣🤣</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:34:47 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">literaaallyyy</div></div>
+        
+        
+        <div class="body">Boy or girl ?</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:34:58 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">Boy or girl ?</div></div>
+        
+        
+        <div class="body">boy baba</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:35:48 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">🤣🤣</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:35:50 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">apa madiro andaiita muskana
+ndakapusa🤣🤣</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:35:59 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">boy baba</div></div>
+        
+        
+        <div class="body">I want a boyyy 😭😭😭😭</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:36:01 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">apa madiro andaiita muskana
+ndakapusa🤣🤣</div></div>
+        <img loading="lazy" src="media/sticker_1793784971.webp" alt="sticker_1793784971.webp" style="max-width:420px; width:0px; border-radius:8px; margin:6px 0;"> <div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">283 KB</div>
+        
+        
+        
+        
+        <div class="timestamp">11/4/2026, 11:36:11 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">Mine hid her gender and they said it might be a girl</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:36:30 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">But I want a boy</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:36:39 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">I want a boyyy 😭😭😭😭</div></div>
+        
+        
+        <div class="body">if you discover its a girl tinochinjana🤣</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:36:40 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">if you discover its a girl tinochinjana🤣</div></div>
+        
+        
+        <div class="body">Yess 🤣🤣🤣</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:36:49 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">Deal bho Kanje</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:36:58 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">Mine hid her gender and they said it might be a girl</div></div>
+        
+        
+        <div class="body">anga akavhara makumbo?🤣</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:36:59 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">Deal bho Kanje</div></div>
+        
+        
+        <div class="body">Uno topper nema diaper</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:37:20 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">guys this is crazyy omg😭😭🤣
+A WHOLE CHILD</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:37:37 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">anga akavhara makumbo?🤣</div></div>
+        
+        
+        <div class="body">Code was in between</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:37:41 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">Uno topper nema diaper</div></div>
+        
+        
+        <div class="body">imi mounza ma wipes</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:37:42 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">guys this is crazyy omg😭😭🤣
+A WHOLE CHILD</div></div>
+        <img loading="lazy" src="media/sticker_1793784971.webp" alt="sticker_1793785076.webp" style="max-width:420px; width:0px; border-radius:8px; margin:6px 0;"> <div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">283 KB</div>
+        
+        
+        
+        
+        <div class="timestamp">11/4/2026, 11:37:56 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">I am scared 🤣🤣</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:38:02 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">dude same</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:38:47 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="sticker">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">146 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">11/4/2026, 11:38:53 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">imi mounza ma wipes</div></div>
+        
+        
+        <div class="body">Deal</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:38:55 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">parents?
+how do they even?</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:38:58 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="sticker">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">262 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">11/4/2026, 11:39:01 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">parents?
+how do they even?</div></div>
+        
+        
+        <div class="body">Bro remember when a min ago tanga tiri vana 😭💔😑</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:39:29 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">☹️☹️☹️</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:40:48 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">the responsibilities we are gonna have?
+apa isu tatajaira kukandira vamwe</div>
+        
+        
+        <div class="timestamp">11/4/2026, 11:41:04 AM</div>
+      </div>
+    
+<div class="message system-notification" data-type="notification_template"><div class="body">System notification (notification_template/biz_me_account_type_is_hosted_transition)</div><div class="timestamp">12/3/2026, 8:11:39 AM</div></div>
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">Wadi bro</div>
+        
+        
+        <div class="timestamp">12/3/2026, 8:11:46 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="sticker">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">949 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 8:57:22 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">omggg</div>
+        
+        
+        <div class="timestamp">12/3/2026, 8:57:25 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">dude hesi iwe</div>
+        
+        
+        <div class="timestamp">12/3/2026, 8:57:32 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">Hanzi na madam ndi ite check up hanzi I am a bad friend how are you 😭😂😂</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:01:31 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">madam is correct</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:03:42 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">BECAUSEEEEEEEEEE</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:03:44 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="image">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">810×1080 • 113 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:04:49 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="image">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">1920×2560 • 548 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:04:50 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="sticker">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">388 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:04:55 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">[image]</div></div>
+        
+        
+        <div class="body">OMG 😭😭😭 CONGRATULATIONS 😭</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:21:48 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">[image]</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">324 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:22:45 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">[sticker]</div></div>
+        
+        
+        <div class="body">im cacklinggggg</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:25:58 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">OMG 😭😭😭 CONGRATULATIONS 😭</div></div>
+        
+        
+        <div class="body">#yousoon</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:26:04 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">#yousoon</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">261 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:27:00 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">Scared 😭😭</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:27:06 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">you should be</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:27:25 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">jokes</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:27:27 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="sticker">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">426 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:27:30 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">it’ll all be worth it in the end</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:27:41 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="image">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">589×1280 • 60 KB</div></div>
+        <div class="caption">From madam</div>
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:27:48 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">Hanzi congratulation 😭</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:27:59 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">[image]</div><div style="font-size:0.9em; color:#666;">From madam</div></div>
+        
+        
+        <div class="body">awwww Grantt🥹
+maita maitaaa🥹aiwa nditendereiwo madhamu weduwe</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:28:08 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="sticker">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">949 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:28:12 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">awwww Grantt🥹
+maita maitaaa🥹aiwa nditendereiwo madhamu weduwe</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">288 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:28:57 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">awwww Grantt🥹
+maita maitaaa🥹aiwa nditendereiwo madhamu weduwe</div></div>
+        
+        
+        <div class="body">Waisatya 😭</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:29:11 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">Was he in with you baba</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:29:21 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">Waisatya 😭</div></div>
+        
+        
+        <div class="body">baba ndaiita kukwata kunge poto remazondi</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:29:30 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">Was he in with you baba</div></div>
+        
+        
+        <div class="body">the whole time 
+ndiye akatozoti musoro waskubuda do one last push</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:29:52 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">baba ndaiita kukwata kunge poto remazondi</div></div>
+        
+        
+        <div class="body">Horror 😭</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:29:55 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">the whole time 
+ndiye akatozoti musoro waskubuda do one last push</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">512×512 • 306 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:29:55 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">[sticker]</div></div>
+        
+        
+        <div class="body">him in that room:</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:30:03 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">the whole time 
+ndiye akatozoti musoro waskubuda do one last push</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">266 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:30:08 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">[sticker]</div></div>
+        
+        
+        <div class="body">Ini nditotya kupinda mu room macho 😭💀</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:30:33 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">[sticker]</div></div>
+        
+        
+        <div class="body">🤣🤣🤣🤣</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:30:44 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">him in that room:</div></div>
+        
+        
+        <div class="body">😂🤣🤣 legend tell him I want to play golf Naye I need notes</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:31:09 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">Ini nditotya kupinda mu room macho 😭💀</div></div>
+        
+        
+        <div class="body">you need to start prepping yourself 🤣youre the one personn she’ll be listening to</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:31:20 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">[image]</div><div style="font-size:0.9em; color:#666;">From madam</div></div>
+        
+        
+        <div class="body">Ndeye zita tell us 😂🤣</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:31:22 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">😂🤣🤣 legend tell him I want to play golf Naye I need notes</div></div>
+        
+        
+        <div class="body">🤣chavaudza</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:31:26 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="sticker">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">426 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:31:29 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">Ndeye zita tell us 😂🤣</div></div>
+        
+        
+        <div class="body">Ronen Star Ivainashe</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:31:36 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">you need to start prepping yourself 🤣youre the one personn she’ll be listening to</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">453 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:32:05 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">[sticker]</div></div>
+        
+        
+        <div class="body">No</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:32:09 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">Just no 💀</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:32:14 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">🤣chavaudza</div></div>
+        
+        
+        <div class="body">Niceee 🤣</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:32:22 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">Ronen Star Ivainashe</div></div>
+        
+        
+        <div class="body">That’s a really cool name 🔥😭 STAR RONEN 🔥</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:33:05 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">Ngauye ndimu dzidzise ma dance</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:33:17 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">That’s a really cool name 🔥😭 STAR RONEN 🔥</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">64×64 • 266 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:34:22 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">its giving some anime shit🤣🤣🤣</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:34:28 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">Ngauye ndimu dzidzise ma dance</div></div>
+        
+        
+        <div class="body">dakutokuigirai ikoko muite practice 😩</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:34:43 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">Just no 💀</div></div>
+        
+        
+        <div class="body">🤣mira hako uone
+uchaona achikudhonza</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:34:56 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">its giving some anime shit🤣🤣🤣</div></div>
+        
+        
+        <div class="body">Christian ndo zvake 😂</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:35:07 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">dakutokuigirai ikoko muite practice 😩</div></div>
+        
+        
+        <div class="body">Yeaaa</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:35:21 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">🤣mira hako uone
+uchaona achikudhonza</div></div>
+        <img loading="lazy" src="media/sticker_1796283335.webp" alt="sticker_1796283335.webp" style="max-width:420px; width:0px; border-radius:8px; margin:6px 0;"> <div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">91 KB</div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:35:35 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">Christian ndo zvake 😂</div></div>
+        
+        
+        <div class="body">🤣🤣🤣literally</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:47:27 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">[sticker]</div></div>
+        
+        
+        <div class="body">🤣🤣🤣🤣</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:47:34 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">madam is correct</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:03:42 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">BECAUSEEEEEEEEEE</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:03:44 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="image">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">810×1080 • 113 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:04:49 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="image">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">1920×2560 • 548 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:04:50 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="sticker">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">388 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:04:55 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">[image]</div></div>
+        
+        
+        <div class="body">OMG 😭😭😭 CONGRATULATIONS 😭</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:21:48 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">[image]</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">324 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:22:45 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">[sticker]</div></div>
+        
+        
+        <div class="body">im cacklinggggg</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:25:58 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">OMG 😭😭😭 CONGRATULATIONS 😭</div></div>
+        
+        
+        <div class="body">#yousoon</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:26:04 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">#yousoon</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">261 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:27:00 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">Scared 😭😭</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:27:06 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">you should be</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:27:25 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">jokes</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:27:27 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="sticker">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">426 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:27:30 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">it’ll all be worth it in the end</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:27:41 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="image">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">589×1280 • 60 KB</div></div>
+        <div class="caption">From madam</div>
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:27:48 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">Hanzi congratulation 😭</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:27:59 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">[image]</div><div style="font-size:0.9em; color:#666;">From madam</div></div>
+        
+        
+        <div class="body">awwww Grantt🥹
+maita maitaaa🥹aiwa nditendereiwo madhamu weduwe</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:28:08 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="sticker">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">949 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:28:12 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">awwww Grantt🥹
+maita maitaaa🥹aiwa nditendereiwo madhamu weduwe</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">288 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:28:57 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">awwww Grantt🥹
+maita maitaaa🥹aiwa nditendereiwo madhamu weduwe</div></div>
+        
+        
+        <div class="body">Waisatya 😭</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:29:11 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">Was he in with you baba</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:29:21 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">Waisatya 😭</div></div>
+        
+        
+        <div class="body">baba ndaiita kukwata kunge poto remazondi</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:29:30 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">Was he in with you baba</div></div>
+        
+        
+        <div class="body">the whole time 
+ndiye akatozoti musoro waskubuda do one last push</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:29:52 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">baba ndaiita kukwata kunge poto remazondi</div></div>
+        
+        
+        <div class="body">Horror 😭</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:29:55 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">the whole time 
+ndiye akatozoti musoro waskubuda do one last push</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">512×512 • 306 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:29:55 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">[sticker]</div></div>
+        
+        
+        <div class="body">him in that room:</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:30:03 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">the whole time 
+ndiye akatozoti musoro waskubuda do one last push</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">266 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:30:08 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">[sticker]</div></div>
+        
+        
+        <div class="body">Ini nditotya kupinda mu room macho 😭💀</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:30:33 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">[sticker]</div></div>
+        
+        
+        <div class="body">🤣🤣🤣🤣</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:30:44 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">him in that room:</div></div>
+        
+        
+        <div class="body">😂🤣🤣 legend tell him I want to play golf Naye I need notes</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:31:09 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">Ini nditotya kupinda mu room macho 😭💀</div></div>
+        
+        
+        <div class="body">you need to start prepping yourself 🤣youre the one personn she’ll be listening to</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:31:20 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">[image]</div><div style="font-size:0.9em; color:#666;">From madam</div></div>
+        
+        
+        <div class="body">Ndeye zita tell us 😂🤣</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:31:22 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">😂🤣🤣 legend tell him I want to play golf Naye I need notes</div></div>
+        
+        
+        <div class="body">🤣chavaudza</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:31:26 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="sticker">
+        
+        
+        
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">426 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:31:29 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">Ndeye zita tell us 😂🤣</div></div>
+        
+        
+        <div class="body">Ronen Star Ivainashe</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:31:36 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">you need to start prepping yourself 🤣youre the one personn she’ll be listening to</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">453 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:32:05 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">[sticker]</div></div>
+        
+        
+        <div class="body">No</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:32:09 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">Just no 💀</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:32:14 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">🤣chavaudza</div></div>
+        
+        
+        <div class="body">Niceee 🤣</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:32:22 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">Ronen Star Ivainashe</div></div>
+        
+        
+        <div class="body">That’s a really cool name 🔥😭 STAR RONEN 🔥</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:33:05 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">Ngauye ndimu dzidzise ma dance</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:33:17 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">That’s a really cool name 🔥😭 STAR RONEN 🔥</div></div>
+        <div style="color:#999; font-style:italic; margin:6px 0;">Media not included<div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">64×64 • 266 KB</div></div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:34:22 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">its giving some anime shit🤣🤣🤣</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:34:28 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">Ngauye ndimu dzidzise ma dance</div></div>
+        
+        
+        <div class="body">dakutokuigirai ikoko muite practice 😩</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:34:43 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">Just no 💀</div></div>
+        
+        
+        <div class="body">🤣mira hako uone
+uchaona achikudhonza</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:34:56 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">its giving some anime shit🤣🤣🤣</div></div>
+        
+        
+        <div class="body">Christian ndo zvake 😂</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:35:07 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">dakutokuigirai ikoko muite practice 😩</div></div>
+        
+        
+        <div class="body">Yeaaa</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:35:21 AM</div>
+      </div>
+    
+
+      <div class="message sent" data-type="sticker">
+        
+        
+        <div class="quoted"><div class="author">Maka T</div><div style="font-size:0.9em; color:#666;">🤣mira hako uone
+uchaona achikudhonza</div></div>
+        <img loading="lazy" src="media/sticker_1796283335.webp" alt="sticker_1796283335.webp" style="max-width:420px; width:0px; border-radius:8px; margin:6px 0;"> <div class="media-meta" style="font-size:0.85em; color:#666; margin-top:6px;">91 KB</div>
+        
+        
+        
+        
+        <div class="timestamp">12/3/2026, 9:35:35 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">Christian ndo zvake 😂</div></div>
+        
+        
+        <div class="body">🤣🤣🤣literally</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:47:27 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        <div class="quoted"><div class="author">Grant X</div><div style="font-size:0.9em; color:#666;">[sticker]</div></div>
+        
+        
+        <div class="body">🤣🤣🤣🤣</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:47:34 AM</div>
+      </div>
+    
+
+      <div class="message received" data-type="chat">
+        
+        
+        
+        
+        
+        <div class="body">mutiudze kana maakuenda</div>
+        
+        
+        <div class="timestamp">12/3/2026, 9:47:41 AM</div>
+      </div>
+    
+  </div>
+
+  <script>
+    (function(){
+      // Lazy-load videos and imgs in exported HTML
+      function applyLazyLoad() {
+        try {
+          if ('IntersectionObserver' in window) {
+            const io = new IntersectionObserver((entries) => {
+              entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                const el = entry.target;
+                if (el.tagName === 'VIDEO') {
+                  const source = el.querySelector('source');
+                  const src = source && source.dataset && source.dataset.src;
+                  if (src && !el.dataset.loaded) {
+                    source.src = src;
+                    el.load();
+                    el.dataset.loaded = '1';
+                  }
+                } else if (el.tagName === 'IMG') {
+                  const ds = el.dataset && el.dataset.src;
+                  if (ds && !el.dataset.loaded) {
+                    el.src = ds;
+                    el.dataset.loaded = '1';
+                  }
+                }
+                io.unobserve(el);
+              });
+            }, { rootMargin: '200px 0px' });
+            document.querySelectorAll('video[data-src]').forEach(v => io.observe(v));
+            // Observe imgs with data-src if present; images already have loading="lazy" so this is optional
+            document.querySelectorAll('img[data-src]').forEach(i => io.observe(i));
+          } else {
+            // Fallback: load all immediately
+            document.querySelectorAll('video[data-src]').forEach(el => {
+              const s = el.querySelector('source');
+              if (s && s.dataset && s.dataset.src) { s.src = s.dataset.src; el.load(); }
+            });
+            document.querySelectorAll('img[data-src]').forEach(i => { if (i.dataset && i.dataset.src) i.src = i.dataset.src; });
+          }
+        } catch (e) {
+          console.error('Lazy load init failed', e);
+        }
+      }
+      // Initialize on DOM ready
+      if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', applyLazyLoad); else applyLazyLoad();
+    })();
+  </script>
+</body>
+</html>
